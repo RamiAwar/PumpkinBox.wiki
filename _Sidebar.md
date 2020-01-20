@@ -1,1 +1,1 @@
-[test] Logging
+[Logging Wrapper](Logging)
