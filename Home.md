@@ -1,8 +1,6 @@
-Welcome to the OpsCore wiki!
+## Welcome to the OpsCore Wiki!
 
-# OpsCore
-
-## What is it?
+### What is OpsCore?
 A desktop application that allows the quick setup of Command Operations Centers with a variable number of connected screens. Surveillance equipment can be added to the network in a modular manner by running the OpsUnit cross-platform app on a client machine. Slave machines connected to the master machine in the operations center can be added by running the cross-platform OpsNode on a locally connected machine and configuring it with the OpsCore server ip address and port. This is what the product is expected to look like. Refer to the below sketches for more details. ( TODO: Add sketches)
 
 ## How does it work?
