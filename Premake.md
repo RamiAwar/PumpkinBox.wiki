@@ -4,3 +4,4 @@ To make this easier, I've written a batch file that generates these configuratio
 
 Things to note:
 - Post build commands: copying OpsCore.dll to main application and linking the shared library.
+- Strange error pops up if no bin directory exists when compiling the projects for the first time. Just proceed to compile OpsCore, even if it fails, then compile SandboxApp, then compile both again and it'll work since the directories were generated. 
