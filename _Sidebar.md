@@ -1,1 +1,1 @@
--Logging
+[test] Logging
