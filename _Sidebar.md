@@ -1,2 +1,5 @@
-[Home](Home)
-[Logging Wrapper](Logging)
+* [Home](Home)
+
+***
+
+* [Logging Wrapper](Logging)
