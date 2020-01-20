@@ -1,5 +1,5 @@
 ## Logger
-The chosen logging library is spdlog, a lightweight and multi-threaded asynchronous C++ logging library. It is added as a git submodule, and its include folder is added to the list of includes when compiling OpsCore. The following macros are defined as a wrapper around the library in the `Log` class:
+The chosen logging library is spdlog, a lightweight and multi-threaded asynchronous C++ logging library. It is added as a git submodule, and its include folder is added to the list of includes when compiling OpsCore. The following macros are defined as a wrapper around the library in the `oc::Log` class:
 
 ```
 OC_TRACE(...) 
